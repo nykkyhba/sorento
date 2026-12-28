@@ -8,6 +8,8 @@
   },
   "type": "module",
   "scripts": {
+    "build:pages": "node pages/build.mjs",
+    "test:pages": "node pages/test.mjs",
     "start": "node server.js",
     "test": "node test.js",
     "test:touch": "node touch-test.js",

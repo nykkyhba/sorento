@@ -1,0 +1,19 @@
+.demo-strip{background:#faf4ed;color:#6b493c;font-size:14px;display:flex;align-items:center;justify-content:space-between;padding:0 var(--x);gap:8px}
+.demo-strip>span{display:flex;align-items:center;font-weight:bold}
+.demo-strip>span:before{content:"";width:7px;height:7px;background:#c52a19;border-radius:50%;margin-right:8px}
+.demo-detail{font-weight:400;margin-left:5px}
+@media(min-width:761px){body[data-demo=buyer] .demo-strip a:first-child{display:none}}
+.demo-strip>div{display:flex;align-items:center;gap:22px}
+.demo-strip a{font-weight:bold;display:flex;align-items:center;min-height:40px}
+.demo-strip a:hover,.demo-strip a[aria-current]{color:#b52918;text-decoration:underline;text-underline-offset:5px}
+.demo-note{background:#fff2e8;color:#843320;border-radius:16px;padding:14px 18px;font-size:15px;margin:0 0 22px}
+body.night .demo-strip{background:#352a26;color:#f6ddd1}
+body.night .demo-strip a[aria-current],body.night .demo-strip a:hover{color:#ff997d}
+#details input:read-only{color:#775b4c;background:#f6f3ef}
+@media(max-width:760px){
+ .demo-strip .demo-detail{display:none}
+ .demo-strip{font-size:13px}
+ .demo-strip>div{gap:14px}
+ .demo-strip a{min-height:44px}
+ .demo-strip>span:before{margin-right:5px}
+}
