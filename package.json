@@ -1,0 +1,29 @@
+{
+  "devDependencies": {
+    "docx": "^9.18.0",
+    "lighthouse": "^13.9.1",
+    "playwright-core": "^1.66.1",
+    "pptxgenjs": "^4.0.1",
+    "sharp": "^0.35.6"
+  },
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test.js",
+    "test:touch": "node touch-test.js",
+    "test:staff": "node staff-test.js",
+    "test:market": "node market-test.js",
+    "test:profile": "node profile-test.js",
+    "test:club": "node club-test.js",
+    "mailru": "node mail-start.js",
+    "start:mail": "node --env-file=.env.mail server.js",
+    "seo": "node seo-check.js",
+    "media": "node optimize.mjs",
+    "audit": "node audit.js"
+  },
+  "dependencies": {
+    "jszip": "^3.10.1",
+    "leaflet": "^1.9.4",
+    "nodemailer": "^10.6.10"
+  }
+}

@@ -1,0 +1,51 @@
+# Зависимости и журналы Node.js
+node_modules/
+*.log
+.npm/
+
+# Локальные настройки, пароли и коды подтверждения
+.env
+.env.*
+*.env
+*.env.*
+!.env.example
+!mail.env.example
+.admin-key.txt
+.admin-login.txt
+.mail-preview.txt
+.test-code.txt
+
+# База SQLite, резервные копии и выгрузки заказов
+*.sqlite*
+*.db
+*.db-*
+/backups/
+Sorento-*.xlsx
+
+# Локальные данные карты. Для сайта нужен roads.json
+/streets.json
+
+# Снимки тестов в корне проекта и локальные отчёты
+/*.jpg
+/sheet.png
+/audit.html
+/test-results/
+/playwright-report/
+/coverage/
+
+# Материалы защиты и архивы для сдачи
+/defense/
+/notes/
+/final/
+/release/
+*.zip
+*.7z
+
+# Временные файлы редакторов и ОС
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+

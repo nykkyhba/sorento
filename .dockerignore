@@ -1,0 +1,16 @@
+*
+!package*.json
+!*.js
+!*.webp
+!bonaqua.png
+!cola.png
+!style.css
+!icon.svg
+!roads.json
+!media/
+!media/*.webp
+test.js
+audit.js
+seo-check.js
+club-test.js
+touch-test.js
